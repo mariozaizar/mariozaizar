@@ -35,6 +35,7 @@
     <meta name="twitter:image" content="https://mariozaizar.github.io/mariozaizar/images/light.png">
     <link rel="stylesheet" href="styles.css">
     <script src="theme.js" defer></script>
+    <script src="showcase.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -267,9 +268,15 @@
                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                   </svg>
-                  <span>Email</span>
+                  <span>Email Me</span>
                 </button>
               </div>
+              <a class="button button-secondary" href="#email-toolkit">
+                <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11.48 3.5a.56.56 0 0 1 1.04 0l2.13 5.11a.56.56 0 0 0 .47.35l5.52.44c.5.04.7.66.32.99l-4.2 3.6a.56.56 0 0 0-.18.56l1.28 5.39a.56.56 0 0 1-.84.61l-4.73-2.89a.56.56 0 0 0-.59 0l-4.73 2.89a.56.56 0 0 1-.84-.61l1.28-5.39a.56.56 0 0 0-.18-.56l-4.2-3.6a.56.56 0 0 1 .32-.99l5.52-.44a.56.56 0 0 0 .47-.35Z"></path>
+                </svg>
+                <span>Featured Project</span>
+              </a>
             </div>
           </div>
         </div>
@@ -455,6 +462,91 @@
             </a>
           </div>
         </div>
+      </section>
+
+      <section id="email-toolkit" class="toolkit" aria-labelledby="toolkit-heading" data-showcase>
+        <div class="container">
+          <div class="toolkit-hero">
+            <div class="toolkit-copy">
+              <span class="toolkit-eyebrow">Featured Project</span>
+              <h2 id="toolkit-heading" class="toolkit-title">
+                Feature-rich email support for
+                <span class="toolkit-word-wrap" aria-hidden="true"><span class="toolkit-word" data-showcase-word>VS Code</span></span>
+                <span class="sr-only">VS Code, Sublime Text, Zed, and Pulsar</span>
+              </h2>
+              <p class="toolkit-lead">
+                Built on open RFC standards, with MIME tooling for highlighting, outlines, hover previews, decoders, attachment export, delivery reports, and anonymization, built natively for each editor you already use.
+              </p>
+              <div class="toolkit-tabs" role="group" aria-label="Choose an editor">
+                <button type="button" class="showcase-tab is-active" data-editor="vscode" aria-pressed="true">VS Code</button>
+                <button type="button" class="showcase-tab" data-editor="sublime" aria-pressed="false">Sublime Text</button>
+                <button type="button" class="showcase-tab" data-editor="zed" aria-pressed="false">Zed</button>
+                <button type="button" class="showcase-tab" data-editor="pulsar" aria-pressed="false">Pulsar</button>
+              </div>
+              <a class="button button-primary toolkit-cta" href="https://mariozaizar.github.io/vscode-email/" data-showcase-cta>
+                <span class="toolkit-icon-stack" aria-hidden="true">
+                  <svg class="showcase-icon is-active" data-editor="vscode" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7 3 12l5 5"/><path d="m16 7 5 5-5 5"/><path d="m14 4-4 16"/></svg>
+                  <svg class="showcase-icon" data-editor="zed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14L5 19h14"/></svg>
+                  <svg class="showcase-icon" data-editor="sublime" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9.5 19 5"/><path d="M5 9.5 19 14.5"/><path d="M19 14.5 5 19"/></svg>
+                  <svg class="showcase-icon" data-editor="pulsar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg>
+                </span>
+                <span>Get <span data-showcase-repo>vscode-email</span></span>
+              </a>
+            </div>
+            <div class="toolkit-media">
+              <div class="toolkit-window">
+                <a class="showcase-shot is-active" data-editor="vscode" href="https://mariozaizar.github.io/vscode-email/" target="_blank" rel="noopener noreferrer">
+                  <img class="theme-img-light" src="images/editors/vscode-light.png" alt="vscode-email running in VS Code, light theme" width="1280" height="778" loading="eager" decoding="async">
+                  <img class="theme-img-dark" src="images/editors/vscode-dark.png" alt="vscode-email running in VS Code, dark theme" width="1280" height="778" loading="eager" decoding="async">
+                </a>
+                <a class="showcase-shot" data-editor="zed" href="https://mariozaizar.github.io/zed-email/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <img class="theme-img-light" src="images/editors/zed-light.png" alt="zed-email running in Zed, light theme" width="1280" height="778" loading="lazy" decoding="async">
+                  <img class="theme-img-dark" src="images/editors/zed-dark.png" alt="zed-email running in Zed, dark theme" width="1280" height="778" loading="lazy" decoding="async">
+                </a>
+                <a class="showcase-shot" data-editor="sublime" href="https://mariozaizar.github.io/email.sublime-syntax/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <img class="theme-img-light" src="images/editors/sublime-light.png" alt="email.sublime-syntax running in Sublime Text, light theme" width="1280" height="778" loading="lazy" decoding="async">
+                  <img class="theme-img-dark" src="images/editors/sublime-dark.png" alt="email.sublime-syntax running in Sublime Text, dark theme" width="1280" height="778" loading="lazy" decoding="async">
+                </a>
+                <a class="showcase-shot" data-editor="pulsar" href="https://mariozaizar.github.io/language-eml/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <img class="theme-img-light" src="images/editors/pulsar-light.png" alt="language-eml running in Pulsar, light theme" width="1280" height="778" loading="lazy" decoding="async">
+                  <img class="theme-img-dark" src="images/editors/pulsar-dark.png" alt="language-eml running in Pulsar, dark theme" width="1280" height="778" loading="lazy" decoding="async">
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="toolkit-matrix">
+            <h3 class="toolkit-matrix-title">Feature matrix</h3>
+            <p class="toolkit-matrix-desc">
+              Where each editor stands today. <strong>Partial</strong> means available with limits
+              (for example, Sublime Text&nbsp;3 only, not TextMate&nbsp;2).
+            </p>
+            <div class="matrix-scroll" tabindex="0" role="region" aria-label="Feature matrix by editor">
+              <table class="matrix-table">
+                <thead><tr><th scope="col">Feature</th><th scope="col">VS Code</th><th scope="col">Zed</th><th scope="col">Sublime Text 4</th><th scope="col">Pulsar</th><th scope="col">ST3 / TextMate</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Syntax highlighting (RFC 5322 headers)</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td></tr>
+                  <tr><th scope="row">Nested MIME &amp; embedded languages</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td></tr>
+                  <tr><th scope="row">Outline &amp; symbol navigation</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-partial">Partial</span></td><td><span class="matrix-status matrix-full">Full</span></td></tr>
+                  <tr><th scope="row">Code folding</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-partial">Partial</span></td></tr>
+                  <tr><th scope="row">Hover previews (Base64, dates)</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-partial">Partial</span></td></tr>
+                  <tr><th scope="row">Live HTML preview</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-missing">Missing</span></td></tr>
+                  <tr><th scope="row">In-place MIME decoders</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-partial">Partial</span></td></tr>
+                  <tr><th scope="row">Save attachments</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-partial">Partial</span></td></tr>
+                  <tr><th scope="row">Delivery reports</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-missing">Missing</span></td></tr>
+                  <tr><th scope="row">Email anonymizer</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-missing">Missing</span></td></tr>
+                  <tr><th scope="row">Snippets &amp; templates</th><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-full">Full</span></td><td><span class="matrix-status matrix-missing">Missing</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <script type="application/json" id="showcase-data">[
+{"key":"vscode","name":"VS Code","repo":"vscode-email","url":"https://mariozaizar.github.io/vscode-email/"},
+{"key":"sublime","name":"Sublime","repo":"email.sublime-syntax","url":"https://mariozaizar.github.io/email.sublime-syntax/"},
+{"key":"zed","name":"Zed","repo":"zed-email","url":"https://mariozaizar.github.io/zed-email/"},
+{"key":"pulsar","name":"Pulsar","repo":"language-eml","url":"https://mariozaizar.github.io/language-eml/"}
+]</script>
       </section>
 
       <section class="work" aria-labelledby="work-heading">
