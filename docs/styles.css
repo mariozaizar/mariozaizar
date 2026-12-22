@@ -451,7 +451,6 @@ code {
 /* Secondary Content — Projects Grid */
 .projects {
   padding-block: clamp(2.75rem, 5.5vw, 4.25rem);
-  border-top: 1px solid var(--border);
 }
 
 .section-header {
@@ -660,19 +659,19 @@ code {
 
 .recommendations-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
 .recommendation-card {
   margin: 0;
-  height: 17.5rem;
+  height: 20.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 0.9rem;
-  padding: 1.25rem;
+  gap: 1rem;
+  padding: 1.65rem 1.75rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background-color: var(--surface);
@@ -709,27 +708,28 @@ code {
 .quote-mark {
   display: block;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 2.75rem;
-  line-height: 0.65;
+  font-size: clamp(4rem, 3rem + 2.2vw, 5.25rem);
+  line-height: 0.54;
   color: var(--accent-text);
   user-select: none;
 }
 
 .quote-mark-open {
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.45rem;
 }
 
 .quote-mark-close {
   text-align: right;
-  margin-top: 0.45rem;
-  margin-bottom: -0.55rem;
+  margin-top: 0.6rem;
+  margin-bottom: -0.85rem;
 }
 
 .recommendation-pull {
   margin: 0;
-  font-size: 0.96rem;
+  font-size: clamp(1.1rem, 1.02rem + 0.35vw, 1.25rem);
   font-weight: 500;
-  line-height: 1.48;
+  line-height: 1.45;
+  text-wrap: pretty;
   color: var(--text);
 }
 
@@ -751,9 +751,9 @@ code {
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
-  font-size: 0.84rem;
-  line-height: 1.55;
+  gap: 0.7rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
   color: var(--text);
 }
 
@@ -778,7 +778,7 @@ code {
   transition: color 150ms ease;
 }
 
-.recommendation-name:hover {
+a.recommendation-name:hover {
   color: var(--accent-hover);
   text-decoration: underline;
   text-underline-offset: 3px;
